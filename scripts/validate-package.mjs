@@ -25,6 +25,7 @@ else {
         if (!t.urlRegex.endsWith('$')) errors.push(`tool "${t.name}": urlRegex must end with $`)
         if (t.urlRegex.length > 2000) errors.push(`tool "${t.name}": urlRegex exceeds 2000 chars`)
         try { new RegExp(t.urlRegex) } catch (e) { errors.push(`tool "${t.name}": invalid regex — ${e.message}`) }
+        if (/\\\\/.test(t.urlRegex)) errors.push(`tool "${t.name}": urlRegex contains an escaped backslash (\\\\) — likely double-escaping; decoded regex must use single backslashes (write \\\ as \\ in JSON source)`)
       }
     }
   }

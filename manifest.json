@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T01:14:07.621Z",
+  "generatedAt": "2026-12-23T03:56:38.368Z",
   "packages": [
     {
       "id": "com.airtable.main",
@@ -1029,7 +1029,7 @@
         },
         {
           "path": "packages/com.discord.main/manifest.json",
-          "sha256": "caa51ae2cfa15c84346cd6ddf9cc71a4ec9dd86d689995a3276f999ff08ab153"
+          "sha256": "2a6ed61694b6238242e34540e480ad4e13ca2253788f4d5c5bbb620deed2823d"
         },
         {
           "path": "packages/com.discord.main/workflows/add_reaction.js",
